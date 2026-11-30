@@ -1,6 +1,6 @@
-# Recipe Hub prototype
+# Recipe Studio prototype
 
-Standalone Recipe Hub UI prototype, hosted with GitHub Pages. No Claude account is required.
+Standalone Recipe Studio UI prototype, hosted with GitHub Pages. No Claude account is required.
 
 The prototype uses sample data. Search rankings, totals and several actions are simulated; it does not connect to production services. Changes last only for the current browser session. This snapshot may differ from later edits to the original artifact.
 
